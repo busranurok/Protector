@@ -28,16 +28,16 @@ class LoginWithPinViewController: UIViewController {
         
         let gestureRecognizer = UITapGestureRecognizer(target: self, action: #selector(hideKeyboard))
         view.addGestureRecognizer(gestureRecognizer)
-
+        
         fetchPin()
         
     }
     
     @IBAction func signInButton(_ sender: Any) {
         
-        if pinTextfield.text == "" {
+        if pinTextfield.text!.count < 4  || pinTextfield.text == "" {
             
-            let alertController = UIAlertController.init(title: "", message: "EMPTY_PIN_MESSAGE".localized(), preferredStyle: .alert)
+            let alertController = UIAlertController.init(title: "", message: "PIN_MUST_BE_4_CHAR".localized(), preferredStyle: .alert)
             
             let okAction = UIAlertAction.init(title: "OK".localized(), style: .default, handler: nil)
             
@@ -45,7 +45,10 @@ class LoginWithPinViewController: UIViewController {
             
             present(alertController, animated: true)
             
+            return
+            
         }
+        
         
         if pins.first!.pin == pinTextfield.text {
             
@@ -63,6 +66,8 @@ class LoginWithPinViewController: UIViewController {
             alertController.addAction(okAction)
             
             present(alertController, animated: true)
+            
+            pinTextfield.text = ""
             
         }
         

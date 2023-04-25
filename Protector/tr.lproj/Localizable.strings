@@ -47,6 +47,7 @@
  LoginWithPin
  */
 "PIN_WRONG" = "Girmiş olduğunuz pin yanlıştır.";
+"PIN_MUST_BE_4_CHAR" = "Pin 4 karakterli olmalıdır!";
 
 /*
  Onboarding

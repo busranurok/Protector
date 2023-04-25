@@ -57,22 +57,28 @@ class PinViewController: UIViewController {
     
     @IBAction func signInButton(_ sender: Any) {
         
-        if pins.count == 0 || pins.first?.pin == nil || pins.first?.pin == "" {
+        var pintext = pinTextfield.text
+        
+        if pinTextfield.text == "" || pinTextfield.text!.count < 4 {
             
-            if pinTextfield.text == "" {
-                
-                let alertController = UIAlertController.init(title: "", message: "EMPTY_PIN_MESSAGE".localized(), preferredStyle: .alert)
-                
-                let okAction = UIAlertAction.init(title: "OK".localized(), style: .default, handler: nil)
-                
-                alertController.addAction(okAction)
-                
-                present(alertController, animated: true)
-                
-            }
+            let alertController = UIAlertController.init(title: "", message: "PIN_MUST_BE_4_CHAR".localized(), preferredStyle: .alert)
+            
+            let okAction = UIAlertAction.init(title: "OK".localized(), style: .default, handler: nil)
+            
+            alertController.addAction(okAction)
+            
+            present(alertController, animated: true)
+            
+            return
+            
+        }
+        
+        
+        if pins.count == 0 || pins.first?.pin == nil || pins.first?.pin == "" {
             
             // DB de kayıtlı bir pin yok, yeni pin oluşturulacak!
             // Insert işlemi
+            
             let newPin = Pin(context: managementContext)
             newPin.pin = pinTextfield.text
             
@@ -86,7 +92,7 @@ class PinViewController: UIViewController {
             let alertController = UIAlertController.init(title: "", message: "PIN_SAVED_SUCCEED".localized(), preferredStyle: .alert)
             
             let okAction = UIAlertAction.init(title: "OK".localized(), style: .default) { action in
-
+                
                 self.performSegue(withIdentifier: "goFromPinDetailToHome", sender: nil)
                 
             }
@@ -99,20 +105,20 @@ class PinViewController: UIViewController {
             
             // DB de kayıtlı bir pin var kullanıcının girmiş olduğu pin ile DB deki kıyaslanacak!
             /*if pins.first!.pin == pinTextfield.text {
-                
-                performSegue(withIdentifier: "goFromSignInToHome", sender: nil)
-                
-            }else {
-                
-                let alertController = UIAlertController.init(title: "", message: "Girmiş olduğunuz pin yanlıştır.", preferredStyle: .alert)
-                
-                let okAction = UIAlertAction.init(title: "Tamam", style: .default, handler: nil)
-                
-                alertController.addAction(okAction)
-                
-                present(alertController, animated: true)
-                
-            }*/
+             
+             performSegue(withIdentifier: "goFromSignInToHome", sender: nil)
+             
+             }else {
+             
+             let alertController = UIAlertController.init(title: "", message: "Girmiş olduğunuz pin yanlıştır.", preferredStyle: .alert)
+             
+             let okAction = UIAlertAction.init(title: "Tamam", style: .default, handler: nil)
+             
+             alertController.addAction(okAction)
+             
+             present(alertController, animated: true)
+             
+             }*/
             
             pins.first?.pin = pinTextfield.text
             appDelegate.saveContext()
@@ -120,7 +126,7 @@ class PinViewController: UIViewController {
             let alertController = UIAlertController.init(title: "", message: "PIN_UPDATED_SUCCEED".localized(), preferredStyle: .alert)
             
             let okAction = UIAlertAction.init(title: "OK".localized(), style: .default) { action in
-
+                
                 self.performSegue(withIdentifier: "goFromPinDetailToHome", sender: nil)
                 
             }

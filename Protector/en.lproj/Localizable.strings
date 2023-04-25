@@ -49,6 +49,7 @@
  LoginWithPin
  */
 "PIN_WRONG" = "The pin you entered is incorrect.";
+"PIN_MUST_BE_4_CHAR" = "Pin must be 4 characters!";
 
 /*
  Onboarding
