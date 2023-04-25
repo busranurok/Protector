@@ -13,6 +13,8 @@ class PasswordDetailViewController: UIViewController {
     @IBOutlet weak var labelSiteName: UILabel!
     @IBOutlet weak var labelMail: UILabel!
     @IBOutlet weak var labelPassword: UILabel!
+    @IBOutlet weak var copyMail: UIButton!
+    @IBOutlet weak var copyPassword: UIButton!
     
     // Diğer sayfadan veri almak için
     var information: Information?
@@ -28,8 +30,23 @@ class PasswordDetailViewController: UIViewController {
             labelSiteName.text = information.siteName
             labelMail.text = information.username
             labelPassword.text = information.password
+            copyMail.setTitle("", for: .normal)
+            copyPassword.setTitle("", for: .normal)
             
         }
+        
+    }
+    
+  
+    @IBAction func copyMailButton(_ sender: Any) {
+        
+        UIPasteboard.general.string = labelMail.text
+        
+    }
+    
+    @IBAction func copyPasswordButton(_ sender: Any) {
+        
+        UIPasteboard.general.string = labelPassword.text
         
     }
     

@@ -204,8 +204,8 @@
 				1F89776B28F9F5C700275733 /* PasswordRowTableViewCell.swift */,
 				1F89776728F9EA2B00275733 /* GmailFloating.swift */,
 				1F89773A28F9E9AF00275733 /* Main.storyboard */,
-				1F89774028F9E9AF00275733 /* Assets.xcassets */,
 				1F89774528F9E9AF00275733 /* Info.plist */,
+				1F89774028F9E9AF00275733 /* Assets.xcassets */,
 				1F89773D28F9E9AF00275733 /* Protector.xcdatamodeld */,
 			);
 			path = Protector;
