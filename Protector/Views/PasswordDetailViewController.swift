@@ -6,6 +6,7 @@
 //
 
 import UIKit
+import Toast
 
 class PasswordDetailViewController: UIViewController {
     
@@ -15,6 +16,7 @@ class PasswordDetailViewController: UIViewController {
     @IBOutlet weak var labelPassword: UILabel!
     @IBOutlet weak var copyMail: UIButton!
     @IBOutlet weak var copyPassword: UIButton!
+    var style = ToastStyle()
     
     // Diğer sayfadan veri almak için
     var information: Information?
@@ -37,16 +39,26 @@ class PasswordDetailViewController: UIViewController {
         
     }
     
-  
+    
     @IBAction func copyMailButton(_ sender: Any) {
         
         UIPasteboard.general.string = labelMail.text
+        
+        ToastManager.shared.style = style
+        self.view.makeToast("E-postanız kopyalandı")
+        ToastManager.shared.isTapToDismissEnabled = true
+        ToastManager.shared.isQueueEnabled = true
         
     }
     
     @IBAction func copyPasswordButton(_ sender: Any) {
         
         UIPasteboard.general.string = labelPassword.text
+        
+        ToastManager.shared.style = style
+        self.view.makeToast("Şifreniz kopyalandı")
+        ToastManager.shared.isTapToDismissEnabled = true
+        ToastManager.shared.isQueueEnabled = true
         
     }
     

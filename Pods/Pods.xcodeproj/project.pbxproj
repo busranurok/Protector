@@ -95,6 +95,7 @@
 		3AFD59B4EF0BA861060AFE4E6B1709AE /* Pods-ProtectorTests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-ProtectorTests-dummy.m"; sourceTree = "<group>"; };
 		3B707138AD438A3E56D2AB91E47C34E4 /* CHIOTPFieldThreeLabel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CHIOTPFieldThreeLabel.swift; path = Sources/CHIOTPFieldThree/CHIOTPFieldThreeLabel.swift; sourceTree = "<group>"; };
 		3E26BA03994713FBEB9C3406695782F1 /* DLRadioButton */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = DLRadioButton; path = DLRadioButton.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3E26BA03994713FBEB9C3406695782F1 /* DLRadioButton.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = DLRadioButton.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		3E46B3E7C01F9D2874C0FEA440E50C5A /* Pods-ProtectorTests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-ProtectorTests-acknowledgements.markdown"; sourceTree = "<group>"; };
 		3ECE677E4A606CCA5CFFB39CC444DA4C /* CHIOTPField-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "CHIOTPField-dummy.m"; sourceTree = "<group>"; };
 		4C5E71D3F03DCD18D5FD50AE2C08D037 /* DLRadioButton.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = DLRadioButton.m; path = DLRadioButton/DLRadioButton.m; sourceTree = "<group>"; };
@@ -109,7 +110,7 @@
 		7323AF940A8B7DDCFAEB109BB51FC9DC /* CHIOTPField-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CHIOTPField-prefix.pch"; sourceTree = "<group>"; };
 		7F9B9564443C23D210720AB8FBF22509 /* Pods-ProtectorTests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-ProtectorTests-umbrella.h"; sourceTree = "<group>"; };
 		82CB48EB201CC9E15883F72CD3AEF926 /* Pods-Protector-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-Protector-dummy.m"; sourceTree = "<group>"; };
-		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		9FF572D2645C1279CA4BB499A2D65444 /* CHIOTPFieldOneLabel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CHIOTPFieldOneLabel.swift; path = Sources/CHIOTPFieldOne/CHIOTPFieldOneLabel.swift; sourceTree = "<group>"; };
 		A1C56A63D165892C3E0C2B4297746F32 /* Pods-ProtectorTests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-ProtectorTests-acknowledgements.plist"; sourceTree = "<group>"; };
 		A3EB2ABE5ACC016CC241B811CFE425BB /* DLRadioButton-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "DLRadioButton-Info.plist"; sourceTree = "<group>"; };
@@ -125,7 +126,7 @@
 		CDF75AC3DBBBB665C1F8CC4FDD081B80 /* DLRadioButton-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "DLRadioButton-dummy.m"; sourceTree = "<group>"; };
 		CF7024296E36EE9B157DE03249F9397F /* CHIOTPFieldFourLabel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CHIOTPFieldFourLabel.swift; path = Sources/CHIOTPFieldFour/CHIOTPFieldFourLabel.swift; sourceTree = "<group>"; };
 		D13F1D9DB51E3D50C46340555EEA85FD /* CHIOTPField.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = CHIOTPField.modulemap; sourceTree = "<group>"; };
-		D2CE9B449E089CD356CC4A54329FEE79 /* CHIOTPField */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = CHIOTPField; path = CHIOTPField.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2CE9B449E089CD356CC4A54329FEE79 /* CHIOTPField.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = CHIOTPField.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		D2F9F0B0A337245FF077B54A4EC888B7 /* Pods-ProtectorTests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-ProtectorTests"; path = Pods_ProtectorTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		D3ACDC92FF4A3D6BFAD2B2F4888A0B1C /* Pods-Protector-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Protector-acknowledgements.plist"; sourceTree = "<group>"; };
 		D4EA2DCDC704295C79D8626719547A1F /* Pods-ProtectorTests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-ProtectorTests.modulemap"; sourceTree = "<group>"; };
@@ -223,8 +224,8 @@
 		3EFF1DD364FA42B8D8AEAF72F164931D /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				D2CE9B449E089CD356CC4A54329FEE79 /* CHIOTPField */,
-				3E26BA03994713FBEB9C3406695782F1 /* DLRadioButton */,
+				D2CE9B449E089CD356CC4A54329FEE79 /* CHIOTPField.framework */,
+				3E26BA03994713FBEB9C3406695782F1 /* DLRadioButton.framework */,
 				22304EC81F0B7DC94A6502DFD6CBD19D /* Pods-Protector */,
 				3035EEF7F2F7A46063FBB8EAEC013340 /* Pods-Protector-ProtectorUITests */,
 				D2F9F0B0A337245FF077B54A4EC888B7 /* Pods-ProtectorTests */,
@@ -276,7 +277,6 @@
 				1309664A86798EF4A3354DB7B4742BC6 /* Three */,
 				F5B817FE4233D9819BD7551488BC4D9F /* Two */,
 			);
-			name = CHIOTPField;
 			path = CHIOTPField;
 			sourceTree = "<group>";
 		};
@@ -304,7 +304,6 @@
 				4C5E71D3F03DCD18D5FD50AE2C08D037 /* DLRadioButton.m */,
 				D980572899459FEEF403F3E12AC33C30 /* Support Files */,
 			);
-			name = DLRadioButton;
 			path = DLRadioButton;
 			sourceTree = "<group>";
 		};
@@ -442,7 +441,7 @@
 			);
 			name = CHIOTPField;
 			productName = CHIOTPField;
-			productReference = D2CE9B449E089CD356CC4A54329FEE79 /* CHIOTPField */;
+			productReference = D2CE9B449E089CD356CC4A54329FEE79 /* CHIOTPField.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		31F16FE6F549BCC81D23176C33BCB1AC /* Pods-Protector */ = {
@@ -519,7 +518,7 @@
 			);
 			name = DLRadioButton;
 			productName = DLRadioButton;
-			productReference = 3E26BA03994713FBEB9C3406695782F1 /* DLRadioButton */;
+			productReference = 3E26BA03994713FBEB9C3406695782F1 /* DLRadioButton.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
@@ -529,7 +528,7 @@
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 1300;
-				LastUpgradeCheck = 1300;
+				LastUpgradeCheck = 1420;
 			};
 			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
 			compatibilityVersion = "Xcode 14.0";
@@ -694,7 +693,7 @@
 				GCC_PREFIX_HEADER = "Target Support Files/DLRadioButton/DLRadioButton-prefix.pch";
 				INFOPLIST_FILE = "Target Support Files/DLRadioButton/DLRadioButton-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -767,7 +766,7 @@
 				GCC_PREFIX_HEADER = "Target Support Files/DLRadioButton/DLRadioButton-prefix.pch";
 				INFOPLIST_FILE = "Target Support Files/DLRadioButton/DLRadioButton-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -802,7 +801,7 @@
 				GCC_PREFIX_HEADER = "Target Support Files/CHIOTPField/CHIOTPField-prefix.pch";
 				INFOPLIST_FILE = "Target Support Files/CHIOTPField/CHIOTPField-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -969,6 +968,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -987,7 +987,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -1035,6 +1035,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -1050,7 +1051,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1115,7 +1116,7 @@
 				GCC_PREFIX_HEADER = "Target Support Files/CHIOTPField/CHIOTPField-prefix.pch";
 				INFOPLIST_FILE = "Target Support Files/CHIOTPField/CHIOTPField-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
