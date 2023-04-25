@@ -124,7 +124,7 @@ class HomeViewController: UIViewController, MFMailComposeViewControllerDelegate 
         
         for information in informationsList {
             
-            informationString += "SITE_NAME".localized() + "\(information.siteName!)" + "USERNAME_OR_EMAIL".localized() + "\(information.username!)" + "YOUR_PASSWORD".localized() + "\(information.password!)\n\n"
+            informationString += "SITE_NAME".localized() + " \(information.siteName!)" + "USERNAME_OR_EMAIL".localized() + " \(information.username!)" + "YOUR_PASSWORD".localized() + " \(information.password!)\n\n"
             
         }
         
