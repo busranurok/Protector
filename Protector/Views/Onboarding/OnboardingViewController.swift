@@ -22,11 +22,11 @@ class OnboardingViewController: UIViewController {
             
             if currentPage == slides.count - 1 {
                 
-                buttonNext.setTitle("Haydi Başla!", for: .normal)
+                buttonNext.setTitle("LETS_START".localized(), for: .normal)
                 
             }else {
                 
-                buttonNext.setTitle("İleri", for: .normal)
+                buttonNext.setTitle("FORWARD".localized(), for: .normal)
                 
             }
             
@@ -43,9 +43,9 @@ class OnboardingViewController: UIViewController {
         buttonNext.titleLabel?.font =  .systemFont(ofSize: 20.0, weight: .bold)
        
         slides = [
-            OnboardingSlide(title: "Şifre unutma derdine son!", description: "Belirleyeceğiniz(isteğinize bağlı) bir tek pin ile tüm şifrelerinizi kaydedin.", image: UIImage(named: "password")!),
-            OnboardingSlide(title: "Güvenliğinizi önemsiyoruz!", description: "Şifrelerinizi yalnızca sizin telefonunuzda tutuyor ve hiç kimse ile paylaşmıyoruz!", image: UIImage(named: "hacker")!),
-            OnboardingSlide(title: "İstediğiniz şekilde paylaşma imkanı!", description: "İster mail, ister sms, ister farklı uygulamalar aracılığıyla şifrelerinizi dilediğiniz ile paylaşabilirsiniz.", image: UIImage(named: "send")!)
+            OnboardingSlide(title: "DONT_FORGET_PASSWORD".localized(), description: "SAVE_ALL_PASSWORD_WITH_ONE".localized(), image: UIImage(named: "password")!),
+            OnboardingSlide(title: "CARE_YOUR_SECURITY".localized(), description: "DONT_SHARE_PASSWORD".localized(), image: UIImage(named: "hacker")!),
+            OnboardingSlide(title: "POSSIBILITY_TO_SHARE".localized(), description: "SHARE_WITH_ANYWAY".localized(), image: UIImage(named: "send")!)
              ]
        
     }

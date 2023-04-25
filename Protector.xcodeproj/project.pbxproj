@@ -32,6 +32,8 @@
 		1F9B00CD2985DCB200D8B0A9 /* UIView+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9B00CC2985DCB200D8B0A9 /* UIView+Extension.swift */; };
 		1F9B00CF2985DDC400D8B0A9 /* OnboardingSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9B00CE2985DDC400D8B0A9 /* OnboardingSlide.swift */; };
 		1F9B00D12985E26000D8B0A9 /* OnboardingCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9B00D02985E26000D8B0A9 /* OnboardingCollectionViewCell.swift */; };
+		1FC4E68529F8125400C94976 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1FC4E68729F8125400C94976 /* Localizable.strings */; };
+		1FC4E68A29F812EB00C94976 /* String+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FC4E68929F812EB00C94976 /* String+Extension.swift */; };
 		9B231E2DCF48578125FBCA63 /* Pods_Protector_ProtectorUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4798348D1BF3EFBC9B0F0F62 /* Pods_Protector_ProtectorUITests.framework */; };
 		E0406BB1738372B977CF0095 /* Pods_Protector.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 87F759BA707E3F4E3E325178 /* Pods_Protector.framework */; };
 		F8F9191A87C81C61CE2820F9 /* Pods_ProtectorTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 27B6FAA707BEFE66E5F67B3C /* Pods_ProtectorTests.framework */; };
@@ -99,6 +101,10 @@
 		1F9B00CC2985DCB200D8B0A9 /* UIView+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIView+Extension.swift"; sourceTree = "<group>"; };
 		1F9B00CE2985DDC400D8B0A9 /* OnboardingSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingSlide.swift; sourceTree = "<group>"; };
 		1F9B00D02985E26000D8B0A9 /* OnboardingCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingCollectionViewCell.swift; sourceTree = "<group>"; };
+		1FC4E68629F8125400C94976 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		1FC4E68829F8129000C94976 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/Localizable.strings; sourceTree = "<group>"; };
+		1FC4E68929F812EB00C94976 /* String+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+Extension.swift"; sourceTree = "<group>"; };
+		1FC4E68D29F8497200C94976 /* en */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = en; path = en.lproj/Main.storyboard; sourceTree = "<group>"; };
 		1FFF4F72299024F100632F74 /* tr */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = tr; path = tr.lproj/MainInterface.storyboard; sourceTree = "<group>"; };
 		1FFF4F73299024F200632F74 /* tr */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = tr; path = tr.lproj/Main.storyboard; sourceTree = "<group>"; };
 		27B6FAA707BEFE66E5F67B3C /* Pods_ProtectorTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ProtectorTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -198,7 +204,6 @@
 			isa = PBXGroup;
 			children = (
 				1F9B00CB2985DC9100D8B0A9 /* Extensions */,
-				1F9B00C72985D7C100D8B0A9 /* CustomViews */,
 				1F9B00C62985D7B500D8B0A9 /* Views */,
 				1F9B00C52985D7AE00D8B0A9 /* Models */,
 				1F89773428F9E9AF00275733 /* AppDelegate.swift */,
@@ -209,6 +214,7 @@
 				1F89774528F9E9AF00275733 /* Info.plist */,
 				1F89774028F9E9AF00275733 /* Assets.xcassets */,
 				1F89773D28F9E9AF00275733 /* Protector.xcdatamodeld */,
+				1FC4E68729F8125400C94976 /* Localizable.strings */,
 			);
 			path = Protector;
 			sourceTree = "<group>";
@@ -254,13 +260,6 @@
 			path = Views;
 			sourceTree = "<group>";
 		};
-		1F9B00C72985D7C100D8B0A9 /* CustomViews */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = CustomViews;
-			sourceTree = "<group>";
-		};
 		1F9B00C82985D7E100D8B0A9 /* Onboarding */ = {
 			isa = PBXGroup;
 			children = (
@@ -274,6 +273,7 @@
 			isa = PBXGroup;
 			children = (
 				1F9B00CC2985DCB200D8B0A9 /* UIView+Extension.swift */,
+				1FC4E68929F812EB00C94976 /* String+Extension.swift */,
 			);
 			path = Extensions;
 			sourceTree = "<group>";
@@ -386,7 +386,6 @@
 			knownRegions = (
 				en,
 				tr,
-				Base,
 			);
 			mainGroup = 1F89772828F9E9AF00275733;
 			packageReferences = (
@@ -409,6 +408,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				1F89774128F9E9AF00275733 /* Assets.xcassets in Resources */,
+				1FC4E68529F8125400C94976 /* Localizable.strings in Resources */,
 				1F89773C28F9E9AF00275733 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -545,6 +545,7 @@
 				1F89773528F9E9AF00275733 /* AppDelegate.swift in Sources */,
 				1F9B00D12985E26000D8B0A9 /* OnboardingCollectionViewCell.swift in Sources */,
 				1F89776828F9EA2B00275733 /* GmailFloating.swift in Sources */,
+				1FC4E68A29F812EB00C94976 /* String+Extension.swift in Sources */,
 				1F9B00CD2985DCB200D8B0A9 /* UIView+Extension.swift in Sources */,
 				1F33F1352989B36B00023889 /* PinViewController.swift in Sources */,
 				1F273B4D299425CC00FB4750 /* LaunchScreen3ViewController.swift in Sources */,
@@ -604,8 +605,18 @@
 			isa = PBXVariantGroup;
 			children = (
 				1FFF4F73299024F200632F74 /* tr */,
+				1FC4E68D29F8497200C94976 /* en */,
 			);
 			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		1FC4E68729F8125400C94976 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1FC4E68629F8125400C94976 /* en */,
+				1FC4E68829F8129000C94976 /* tr */,
+			);
+			name = Localizable.strings;
 			sourceTree = "<group>";
 		};
 /* End PBXVariantGroup section */

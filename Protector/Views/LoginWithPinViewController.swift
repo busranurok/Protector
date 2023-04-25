@@ -37,9 +37,9 @@ class LoginWithPinViewController: UIViewController {
         
         if pinTextfield.text == "" {
             
-            let alertController = UIAlertController.init(title: "", message: "Pin boş geçilemez!", preferredStyle: .alert)
+            let alertController = UIAlertController.init(title: "", message: "EMPTY_PIN_MESSAGE".localized(), preferredStyle: .alert)
             
-            let okAction = UIAlertAction.init(title: "Tamam", style: .default, handler: nil)
+            let okAction = UIAlertAction.init(title: "OK".localized(), style: .default, handler: nil)
             
             alertController.addAction(okAction)
             
@@ -56,9 +56,9 @@ class LoginWithPinViewController: UIViewController {
             
         }else {
             
-            let alertController = UIAlertController.init(title: "", message: "Girmiş olduğunuz pin yanlıştır.", preferredStyle: .alert)
+            let alertController = UIAlertController.init(title: "", message: "PIN_WRONG".localized(), preferredStyle: .alert)
             
-            let okAction = UIAlertAction.init(title: "Tamam", style: .default, handler: nil)
+            let okAction = UIAlertAction.init(title: "OK".localized(), style: .default, handler: nil)
             
             alertController.addAction(okAction)
             

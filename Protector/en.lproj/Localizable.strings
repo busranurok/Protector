@@ -1,0 +1,63 @@
+/*
+ Home
+ */
+/*
+ "Site Adınız: \(information.siteName!)\nKullanıcı Adınız(Ya da E-postanız): \(information.username!)\nŞifreniz: \(information.password!)\n\n".localized()
+ */
+"ALL" = "All";
+"BANK" = "Bank";
+"EMAIL" = "Email";
+"SHOPPING" = "Shopping";
+"OTHER" = "Other";
+"MY_PASSWORD" = "Protector passwords";
+"DELETE" = "Delete";
+"DELETE_MESSAGE" = "Are you sure you want to delete?";
+"GIVE_UP" = "Give Up";
+"UPDATE" = "Update";
+"SITE_NAME" = "Your Site Name:";
+"USERNAME_OR_EMAIL" = "\nYour Username (or Email):";
+"YOUR_PASSWORD" = "\nYour password:";
+
+/*
+ AddOrUpdatePassword
+ */
+"OK" = "Ok";
+"CANCEL" = "Cancel";
+"EMPTY_CATEGORY_MESSAGE" = "Category cannot be empty!";
+"REGISTRATION_SUCCESSFUL" = "Your registration has been successful.";
+"EMPTY_FIELD_ERROR_MESSAGE" = "Fields cannot be empty!";
+"SELECT_CATEGORY" = "Select Category";
+
+/*
+ PasswordDetail
+ */
+"EMAIL_COPIED" = "Your email has been copied.";
+"PASSWORD_COPIED" = "Your password has been copied.";
+
+
+/*
+ Pin
+ */
+"CREATE_PIN" = "Create Pin";
+"UPDATE_PIN" = "Update Pin";
+"EMPTY_PIN_MESSAGE" = "Pin cannot be empty!";
+"PIN_SAVED_SUCCEED" = "The pin you entered has been successfully registered.";
+"PIN_UPDATED_SUCCEED" = "The pin you entered has been successfully updated.";
+
+
+/*
+ LoginWithPin
+ */
+"PIN_WRONG" = "The pin you entered is incorrect.";
+
+/*
+ Onboarding
+ */
+"FORWARD" = "Forward";
+"LETS_START" = "Let's Start!";
+"DONT_FORGET_PASSWORD" = "No more worrying about forgetting your password!";
+"SAVE_ALL_PASSWORD_WITH_ONE" = "Save all your passwords with a single pin you specify (optionally).";
+"CARE_YOUR_SECURITY" = "We care about your safety!";
+"DONT_SHARE_PASSWORD" = "We only keep your passwords on your phone and do not share them with anyone!";
+"POSSIBILITY_TO_SHARE" = "Possibility to share the way you want!";
+"SHARE_WITH_ANYWAY" = "You can share your passwords with anyone you want, whether via e-mail, sms or different applications.";

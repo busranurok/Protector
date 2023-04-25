@@ -47,12 +47,12 @@ class AddOrUpdatePasswordViewController: UIViewController {
         // Ekran boyutuna göre yayılması
         toolbar.sizeToFit()
         
-        let okButton = UIBarButtonItem(title: "Tamam", style: .plain, target: self, action: #selector(AddOrUpdatePasswordViewController.okClick))
+        let okButton = UIBarButtonItem(title: "OK".localized(), style: .plain, target: self, action: #selector(AddOrUpdatePasswordViewController.okClick))
         okButton.tintColor = UIColor(named: "AccentColor")
         
         let blankButton = UIBarButtonItem(barButtonSystemItem: .flexibleSpace, target: nil, action: nil)
         
-        let cancelButton = UIBarButtonItem(title: "İptal", style: .plain, target: self, action: #selector(self.cancelButton))
+        let cancelButton = UIBarButtonItem(title: "CANCEL".localized(), style: .plain, target: self, action: #selector(self.cancelButton))
         cancelButton.tintColor = UIColor.red
         
         toolbar.setItems([cancelButton, blankButton, okButton], animated: true)
@@ -72,7 +72,7 @@ class AddOrUpdatePasswordViewController: UIViewController {
     
     override func viewWillAppear(_ animated: Bool) {
         
-        categories = ["Kategori Seçiniz","Banka","E-posta","Alışveriş","Diğer"]
+        categories = ["SELECT_CATEGORY".localized(),"BANK".localized(),"EMAIL".localized(),"SHOPPING".localized(),"OTHER".localized()]
         
         // Textfield' e tıkladığım zaman pickerview tetiklendi.
         textfieldCategory.txtfld.inputView = pickerView
@@ -158,9 +158,9 @@ class AddOrUpdatePasswordViewController: UIViewController {
                 
                 if textfieldCategory.txtfld.text == categories[0] {
                     
-                    let alertController = UIAlertController.init(title: "", message: "Kategori boş geçilemez!", preferredStyle: .alert)
+                    let alertController = UIAlertController.init(title: "", message: "EMPTY_CATEGORY_MESSAGE!".localized(), preferredStyle: .alert)
                     
-                    let okAction = UIAlertAction.init(title: "Tamam", style: .default, handler: nil)
+                    let okAction = UIAlertAction.init(title: "OK".localized(), style: .default, handler: nil)
                     
                     alertController.addAction(okAction)
                     
@@ -193,9 +193,9 @@ class AddOrUpdatePasswordViewController: UIViewController {
                 // veritabanına kaydettim
                 appDelegate.saveContext()
                 
-                let alertController = UIAlertController.init(title: "", message: "Kayıt işleminiz başarıyla gerçekleşmiştir.", preferredStyle: .alert)
+                let alertController = UIAlertController.init(title: "", message: "REGISTRATION_SUCCESSFUL".localized(), preferredStyle: .alert)
                 
-                let okAction = UIAlertAction.init(title: "Tamam", style: .default) { action in
+                let okAction = UIAlertAction.init(title: "OK".localized(), style: .default) { action in
                     
                     self.textfieldCategory.txtfld.text = ""
                     self.textfieldSiteName.txtfld.text = ""
@@ -212,9 +212,9 @@ class AddOrUpdatePasswordViewController: UIViewController {
                 
             }else {
                 
-                let alertController = UIAlertController.init(title: "", message: "Alanlar boş geçilemez!", preferredStyle: .alert)
+                let alertController = UIAlertController.init(title: "", message: "EMPTY_FIELD_ERROR_MESSAGE".localized(), preferredStyle: .alert)
                 
-                let okAction = UIAlertAction.init(title: "Tamam", style: .default, handler: nil)
+                let okAction = UIAlertAction.init(title: "OK".localized(), style: .default, handler: nil)
                 
                 alertController.addAction(okAction)
                 

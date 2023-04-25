@@ -1,0 +1,90 @@
+/*
+ MAIN
+ */
+"Protector" = "Protector";
+"Save all your passwords with a single password." = "Save all your passwords with a single password.";
+"One-to-one solution for saving password." = "One-to-one solution for saving password.";
+"Forward" = "Forward";
+"Home Page" = "Home Page";
+"Search by Site Name" = "Search by Site Name";
+"All" = "All";
+"Bank" = "Bank";
+"Email" = "Email";
+"Shopping" = "Shopping";
+"Other" = "Other";
+"Category:" = "Category:";
+"Site Name:" = "Site Name:";
+"ENTER SITE NAME" = "ENTER SITE NAME";
+"ENTER EMAIL" = "ENTER EMAIL";
+"ENTER PASSWORD" = "ENTER PASSWORD";
+"SAVE" = "SAVE";
+"LOGIN" = "LOGIN";
+"Create Pin" = "Create Pin";
+"Confidentiality Agreement" = "Confidentiality Agreement";
+"CATEGORY NAME" = "CATEGORY NAME";
+"SITE NAME" = "SITE NAME";
+"EMAIL" = "EMAIL";
+"PASSWORD" = "PASSWORD";
+
+/*
+ SignIn
+ */
+"No registered user was found in the system." = "No registered user was found in the system.";
+"Ok" = "Ok";
+"Email(Username) or password is incorrect." = "Email(Username) or password is incorrect.";
+"Fields cannot be left blank!" = "Fields cannot be left blank!";
+
+/*
+ SignUp
+ */
+"I have read and approve the confidentiality agreement." = "I have read and approve the confidentiality agreement.";
+"You need to confirm the confidentiality agreement!" = "You need to confirm the confidentiality agreement!";
+"Your registration has been successful." = "Your registration has been successful.";
+"The passwords you entered do not match." = "The passwords you entered do not match.";
+
+/*
+ Home
+ */
+"Delete" = "Delete";
+"Are you sure you want to delete?" = "Are you sure you want to delete?";
+"Give Up" = "Give Up";
+"Update" = "Update";
+
+/*
+ AddOrUpdatePassword
+ */
+"Cancel" = "Cancel";
+"Category cannot be empty!" = "Category cannot be empty!";
+
+/*
+ PasswordDetail
+ */
+"Your email has been copied." = "Your email has been copied.";
+"Your password has been copied." = "Your password has been copied.";
+
+
+/*
+ Pin
+ */
+"Create Pin" = "Create Pin";
+"Update Pin" = "Update Pin";
+"Pin cannot be empty!" = "Pin cannot be empty!";
+"The pin you entered has been successfully registered." = "The pin you entered has been successfully registered.";
+"The pin you entered has been successfully updated." = "The pin you entered has been successfully updated.";
+
+
+/*
+ LoginWithPin
+ */
+"The pin you entered is incorrect." = "The pin you entered is incorrect.";
+
+/*
+ Onboarding
+ */
+"Let's Get Started!" = "Let's Get Started!";
+"No more worrying about forgetting your password!" = "No more worrying about forgetting your password!";
+"Save all your passwords with a single pin you specify (optionally)." = "Save all your passwords with a single pin you specify (optionally).";
+"We care about your safety!" = "We care about your safety!";
+"We only keep your passwords on your phone and do not share them with anyone!" = "We only keep your passwords on your phone and do not share them with anyone!";
+"Possibility to share the way you want!" = "Possibility to share the way you want!";
+"You can share your passwords with anyone you want, whether via e-mail, sms or different applications." = "You can share your passwords with anyone you want, whether via e-mail, sms or different applications.";

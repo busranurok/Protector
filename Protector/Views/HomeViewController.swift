@@ -28,9 +28,9 @@ class HomeViewController: UIViewController, MFMailComposeViewControllerDelegate 
     var searchingWord: String?
     var scopeButtonClicked: Bool = false
     
-    var imagesList: [String: String] = ["Banka": "bank-icon", "E-posta":"mail-icon","Alışveriş":"shopping-icon","Diğer":"other-icon"]
+    var imagesList: [String: String] = ["Banka": "bank-icon", "Bank": "bank-icon", "E-posta":"mail-icon", "Email":"mail-icon", "Alışveriş":"shopping-icon", "Shopping":"shopping-icon", "Diğer":"other-icon", "Other":"other-icon"]
     
-    var scopeList : [String] = ["Hepsi","Banka","E-Posta","Alışveriş","Diğer"]
+    var scopeList : [String] = ["ALL".localized(),"BANK".localized(),"EMAIL".localized(),"SHOPPING".localized(),"OTHER".localized()]
     
     var informationString: String = ""
     
@@ -119,12 +119,12 @@ class HomeViewController: UIViewController, MFMailComposeViewControllerDelegate 
     
     @IBAction func sendWithMail(_ sender: Any) {
         
-        let firstActivityItem = "Protector şifrelerim"
+        let firstActivityItem = "MY_PASSWORD".localized()
         informationString = ""
         
         for information in informationsList {
             
-            informationString += "Site Adınız: \(information.siteName!)\nKullanıcı Adınız(Ya da E-postanız): \(information.username!)\nŞifreniz: \(information.password!)\n\n"
+            informationString += "SITE_NAME".localized() + "\(information.siteName!)" + "USERNAME_OR_EMAIL".localized() + "\(information.username!)" + "YOUR_PASSWORD".localized() + "\(information.password!)\n\n"
             
         }
         
@@ -266,11 +266,11 @@ extension HomeViewController: UITableViewDelegate, UITableViewDataSource {
     // Satırı sağdan kaydırdığımızda yapılacak işlemler
     func tableView(_ tableView: UITableView, trailingSwipeActionsConfigurationForRowAt indexPath: IndexPath) -> UISwipeActionsConfiguration? {
         
-        let deleteAction = UIContextualAction(style: .destructive, title: "Sil") { contextualAction, view, boolValue in
+        let deleteAction = UIContextualAction(style: .destructive, title: "DELETE".localized()) { contextualAction, view, boolValue in
             
-            let alertController = UIAlertController.init(title: "", message: "Silmek istediğinizden emin misiniz?", preferredStyle: .actionSheet)
+            let alertController = UIAlertController.init(title: "", message: "DELETE_MESSAGE".localized(), preferredStyle: .actionSheet)
             
-            let okAction = UIAlertAction.init(title: "Sil", style: .destructive) { action in
+            let okAction = UIAlertAction.init(title: "DELETE".localized(), style: .destructive) { action in
                 
                 // Hangi satırı sileceğimi ele aldım
                 let information = self.informationsList[indexPath.row]
@@ -295,7 +295,7 @@ extension HomeViewController: UITableViewDelegate, UITableViewDataSource {
                 
             }
             
-            let cancelAction = UIAlertAction.init(title: "Vazgeç", style: .cancel) { action in
+            let cancelAction = UIAlertAction.init(title: "GIVE_UP".localized(), style: .cancel) { action in
                 
                 self.passwordsTableView.reloadData()
                 
@@ -308,7 +308,7 @@ extension HomeViewController: UITableViewDelegate, UITableViewDataSource {
             
         }
         
-        let updateAction = UIContextualAction(style: .normal, title: "Güncelle") { contextualAction, view, boolValue in
+        let updateAction = UIContextualAction(style: .normal, title: "UPDATE".localized()) { contextualAction, view, boolValue in
             
             self.performSegue(withIdentifier: "goFromHomeToAddOrUpdate", sender: indexPath.row)
             

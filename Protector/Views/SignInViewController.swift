@@ -39,6 +39,8 @@ class SignInViewController: UIViewController {
         
         buttonSignIn.layer.cornerRadius = 30
         
+        buttonSignIn.setTitle("LOGIN".localized(), for: .normal)
+        
         // Veri okuma işlemi
         let mail = userDefault.string(forKey: "Mail") ?? "Empty"
         let password = userDefault.string(forKey: "Password") ?? "Empty"
@@ -99,9 +101,9 @@ class SignInViewController: UIViewController {
                 
                 if usersList.count == 0 {
                     
-                    let alertController = UIAlertController.init(title: "", message: "Sistemde kayıtlı herhangi bir kullanıcı bulunamamıştır.", preferredStyle: .alert)
+                    let alertController = UIAlertController.init(title: "", message: "Sistemde kayıtlı herhangi bir kullanıcı bulunamamıştır.".localized(), preferredStyle: .alert)
                     
-                    let okAction = UIAlertAction.init(title: "Tamam", style: .default, handler: nil)
+                    let okAction = UIAlertAction.init(title: "Tamam".localized(), style: .default, handler: nil)
                     
                     alertController.addAction(okAction)
                     
@@ -125,9 +127,9 @@ class SignInViewController: UIViewController {
                     
                 }else {
                     
-                    let alertController = UIAlertController.init(title: "", message: "E-posta(Kullanıcı adı) ya da şifre yanlıştır.", preferredStyle: .alert)
+                    let alertController = UIAlertController.init(title: "", message: "E-posta(Kullanıcı adı) ya da şifre yanlıştır.".localized(), preferredStyle: .alert)
                     
-                    let okAction = UIAlertAction.init(title: "Tamam", style: .default, handler: nil)
+                    let okAction = UIAlertAction.init(title: "Tamam".localized(), style: .default, handler: nil)
                     
                     alertController.addAction(okAction)
                     
@@ -137,9 +139,9 @@ class SignInViewController: UIViewController {
                 
             }else {
                 
-                let alertController = UIAlertController.init(title: "", message: "Alanlar boş geçilemez!", preferredStyle: .alert)
+                let alertController = UIAlertController.init(title: "", message: "Alanlar boş geçilemez!".localized(), preferredStyle: .alert)
                 
-                let okAction = UIAlertAction.init(title: "Tamam", style: .default, handler: nil)
+                let okAction = UIAlertAction.init(title: "Tamam".localized(), style: .default, handler: nil)
                 
                 alertController.addAction(okAction)
                 
@@ -149,7 +151,7 @@ class SignInViewController: UIViewController {
             
         }else {
             
-            let alertController = UIAlertController.init(title: "", message: "Alanlar boş geçilemez!", preferredStyle: .alert)
+            let alertController = UIAlertController.init(title: "", message: "Alanlar boş geçilemez!".localized(), preferredStyle: .alert)
             
             let okAction = UIAlertAction.init(title: "Tamam", style: .default, handler: nil)
             

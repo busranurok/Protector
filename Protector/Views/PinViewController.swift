@@ -37,11 +37,11 @@ class PinViewController: UIViewController {
         
         if pins.count == 0 || pins.first?.pin == nil || pins.first?.pin == "" {
             
-            signInButton.setTitle("Pin Oluştur", for: .normal)
+            signInButton.setTitle("CREATE_PIN".localized(), for: .normal)
             
         }else {
             
-            signInButton.setTitle("Pin Güncelle", for: .normal)
+            signInButton.setTitle("UPDATE_PIN".localized(), for: .normal)
             
         }
         
@@ -61,9 +61,9 @@ class PinViewController: UIViewController {
             
             if pinTextfield.text == "" {
                 
-                let alertController = UIAlertController.init(title: "", message: "Pin boş geçilemez!", preferredStyle: .alert)
+                let alertController = UIAlertController.init(title: "", message: "EMPTY_PIN_MESSAGE".localized(), preferredStyle: .alert)
                 
-                let okAction = UIAlertAction.init(title: "Tamam", style: .default, handler: nil)
+                let okAction = UIAlertAction.init(title: "OK".localized(), style: .default, handler: nil)
                 
                 alertController.addAction(okAction)
                 
@@ -83,9 +83,9 @@ class PinViewController: UIViewController {
             pinTextfield.text = String(repeating: " ", count: 4)
             pinTextfield.text = ""
             
-            let alertController = UIAlertController.init(title: "", message: "Girmiş olduğunuz pin başarıyla kaydedilmiştir.", preferredStyle: .alert)
+            let alertController = UIAlertController.init(title: "", message: "PIN_SAVED_SUCCEED".localized(), preferredStyle: .alert)
             
-            let okAction = UIAlertAction.init(title: "Tamam", style: .default) { action in
+            let okAction = UIAlertAction.init(title: "OK".localized(), style: .default) { action in
 
                 self.performSegue(withIdentifier: "goFromPinDetailToHome", sender: nil)
                 
@@ -117,9 +117,9 @@ class PinViewController: UIViewController {
             pins.first?.pin = pinTextfield.text
             appDelegate.saveContext()
             
-            let alertController = UIAlertController.init(title: "", message: "Girmiş olduğunuz pin başarıyla güncellenmiştir.", preferredStyle: .alert)
+            let alertController = UIAlertController.init(title: "", message: "PIN_UPDATED_SUCCEED".localized(), preferredStyle: .alert)
             
-            let okAction = UIAlertAction.init(title: "Tamam", style: .default) { action in
+            let okAction = UIAlertAction.init(title: "OK".localized(), style: .default) { action in
 
                 self.performSegue(withIdentifier: "goFromPinDetailToHome", sender: nil)
                 

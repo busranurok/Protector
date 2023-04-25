@@ -45,7 +45,7 @@ class PasswordDetailViewController: UIViewController {
         UIPasteboard.general.string = labelMail.text
         
         ToastManager.shared.style = style
-        self.view.makeToast("E-postanız kopyalandı")
+        self.view.makeToast("EMAIL_COPIED".localized())
         ToastManager.shared.isTapToDismissEnabled = true
         ToastManager.shared.isQueueEnabled = true
         
@@ -56,7 +56,7 @@ class PasswordDetailViewController: UIViewController {
         UIPasteboard.general.string = labelPassword.text
         
         ToastManager.shared.style = style
-        self.view.makeToast("Şifreniz kopyalandı")
+        self.view.makeToast("PASSWORD_COPIED".localized())
         ToastManager.shared.isTapToDismissEnabled = true
         ToastManager.shared.isQueueEnabled = true
         

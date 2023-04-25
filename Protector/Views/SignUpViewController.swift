@@ -31,7 +31,7 @@ class SignUpViewController: UIViewController {
         buttonSignUp.layer.cornerRadius = 30
         
         let underlineAttribute = [NSAttributedString.Key.underlineStyle: NSUnderlineStyle.thick.rawValue, NSAttributedString.Key.foregroundColor : UIColor.systemBlue] as [NSAttributedString.Key : Any]
-        let underlineAttributedString = NSAttributedString(string: "Gizlilik sözleşmesini okudum, onaylıyorum.", attributes: underlineAttribute)
+        let underlineAttributedString = NSAttributedString(string: "Gizlilik sözleşmesini okudum, onaylıyorum.".localized(), attributes: underlineAttribute)
         labelPolicy.attributedText = underlineAttributedString
         checkBoxPrivacyPolicy.isMultipleSelectionEnabled = true
         /*self.navigationItem.title = "Kayıt"
@@ -92,9 +92,9 @@ class SignUpViewController: UIViewController {
         
         if !checkBoxPrivacyPolicy.isSelected {
             
-            let alertController = UIAlertController.init(title: "", message: "Gizlilik sözleşmesini onaylamanız gerekiyor!", preferredStyle: .alert)
+            let alertController = UIAlertController.init(title: "", message: "Gizlilik sözleşmesini onaylamanız gerekiyor!".localized(), preferredStyle: .alert)
             
-            let okAction = UIAlertAction.init(title: "Tamam", style: .default) { action in
+            let okAction = UIAlertAction.init(title: "Tamam".localized(), style: .default) { action in
               
                 return
             }
@@ -130,9 +130,9 @@ class SignUpViewController: UIViewController {
                     
                     appDelegate.saveContext()
                     
-                    let alertController = UIAlertController.init(title: "", message: "Kayıt işleminiz başarıyla gerçekleşmiştir.", preferredStyle: .alert)
+                    let alertController = UIAlertController.init(title: "", message: "Kayıt işleminiz başarıyla gerçekleşmiştir.".localized(), preferredStyle: .alert)
                     
-                    let okAction = UIAlertAction.init(title: "Tamam", style: .default) { action in
+                    let okAction = UIAlertAction.init(title: "Tamam".localized(), style: .default) { action in
                         
                         self.textfieldMail.txtfld.text = ""
                         self.textfieldPassword.txtfld.text = ""
@@ -148,9 +148,9 @@ class SignUpViewController: UIViewController {
                     
                 }else {
                     
-                    let alertController = UIAlertController.init(title: "", message: "Girdiğiniz şifreler uyuşmuyor.", preferredStyle: .alert)
+                    let alertController = UIAlertController.init(title: "", message: "Girdiğiniz şifreler uyuşmuyor.".localized(), preferredStyle: .alert)
                     
-                    let okAction = UIAlertAction.init(title: "Tamam", style: .default) { action in
+                    let okAction = UIAlertAction.init(title: "Tamam".localized(), style: .default) { action in
                         
                         self.textfieldPassword.txtfld.text = ""
                         self.textfieldPasswordAgain.txtfld.text = ""
@@ -165,9 +165,9 @@ class SignUpViewController: UIViewController {
                 
             }else {
                 
-                let alertController = UIAlertController.init(title: "", message: "Alanlar boş geçilemez!", preferredStyle: .alert)
+                let alertController = UIAlertController.init(title: "", message: "Alanlar boş geçilemez!".localized(), preferredStyle: .alert)
                 
-                let okAction = UIAlertAction.init(title: "Tamam", style: .default, handler: nil)
+                let okAction = UIAlertAction.init(title: "Tamam".localized(), style: .default, handler: nil)
                 
                 alertController.addAction(okAction)
                 

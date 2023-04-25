@@ -1,0 +1,61 @@
+/*
+ Home
+ */
+/*
+ "Site Adınız: \(information.siteName!)\nKullanıcı Adınız(Ya da E-postanız): \(information.username!)\nŞifreniz: \(information.password!)\n\n".localized()
+ */
+"ALL" = "Hepsi";
+"BANK" = "Banka";
+"EMAIL" = "E-posta";
+"SHOPPING" = "Alışveriş";
+"OTHER" = "Diğer";
+"MY_PASSWORD" = "Protector şifrelerim";
+"DELETE" = "Sil";
+"DELETE_MESSAGE" = "Silmek istediğinizden emin misiniz?";
+"GIVE_UP" = "Vazgeç";
+"UPDATE" = "Güncelle";
+"SITE_NAME" = "Site Adınız:";
+"USERNAME_OR_EMAIL" = "\nKullanıcı Adınız(Ya da E-postanız):";
+"YOUR_PASSWORD" = "\nŞifreniz:";
+
+/*
+ AddOrUpdatePassword
+ */
+"OK" = "Tamam";
+"CANCEL" = "İptal";
+"EMPTY_CATEGORY_MESSAGE" = "Kategori boş geçilemez!";
+"REGISTRATION_SUCCESSFUL" = "Kayıt işleminiz başarıyla gerçekleşmiştir.";
+"EMPTY_FIELD_ERROR_MESSAGE" = "Alanlar boş geçilemez!";
+"SELECT_CATEGORY" = "Kategori Seçiniz";
+
+/*
+ PasswordDetail
+ */
+"EMAIL_COPIED" = "E-postanız kopyalandı.";
+"PASSWORD_COPIED" = "Şifreniz kopyalandı.";
+
+/*
+ Pin
+ */
+"CREATE_PIN" = "Pin Oluştur";
+"UPDATE_PIN" = "Pin Güncelle";
+"EMPTY_PIN_MESSAGE" = "Pin boş geçilemez!";
+"PIN_SAVED_SUCCEED" = "Girmiş olduğunuz pin başarıyla kaydedilmiştir.";
+"PIN_UPDATED_SUCCEED" = "Girmiş olduğunuz pin başarıyla güncellenmiştir.";
+
+/*
+ LoginWithPin
+ */
+"PIN_WRONG" = "Girmiş olduğunuz pin yanlıştır.";
+
+/*
+ Onboarding
+ */
+"FORWARD" = "İleri";
+"LETS_START" = "Haydi Başla!";
+"DONT_FORGET_PASSWORD" = "Şifre unutma derdine son!";
+"SAVE_ALL_PASSWORD_WITH_ONE" = "Belirleyeceğiniz(isteğinize bağlı) bir tek pin ile tüm şifrelerinizi kaydedin.";
+"CARE_YOUR_SECURITY" = "Güvenliğinizi önemsiyoruz!";
+"DONT_SHARE_PASSWORD" = "Şifrelerinizi yalnızca sizin telefonunuzda tutuyor ve hiç kimse ile paylaşmıyoruz!";
+"POSSIBILITY_TO_SHARE" = "İstediğiniz şekilde paylaşma imkanı!";
+"SHARE_WITH_ANYWAY" = "İster mail, ister sms, ister farklı uygulamalar aracılığıyla şifrelerinizi dilediğiniz ile paylaşabilirsiniz.";
