@@ -26,6 +26,8 @@ Protector
 - [MessageUI] - A User Interface for Composing Email and Text Messages
 - [UserDefaults] - An Interface to The User’s Defaults Database, Where You Store Key-Value Pairs Persistently Across Launches of Your App
 - [CHIOTPField] - Pin
+- [Toast-Swift ] - Toast-Swift is a Swift extension that adds toast notifications to the UIView object class. 
+- [UIPasteboard] - An object that helps a user share data from one place to another within your app, and from your app to other apps. 
 
 ### Upcoming Features
 - Login With Google & Login With Microsoft.
@@ -81,3 +83,5 @@ Just download and run with Xcode.
  [MessageUI]: <https://developer.apple.com/documentation/messageui>
  [UserDefaults]: <https://developer.apple.com/documentation/foundation/userdefaults>
  [CHIOTPField]: <https://github.com/ChiliLabs/CHIOTPField>
+ [Toast-Swift ]: <https://github.com/scalessec/Toast-Swift>
+ [UIPasteboard]: <https://developer.apple.com/documentation/uikit/uipasteboard>
